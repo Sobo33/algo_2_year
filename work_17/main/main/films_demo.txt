@@ -1,0 +1,4 @@
+MOVIES1 3
+Action "Fight Club" "David Fincher" 8.8 1999 139
+Comedy "Platoon" "Oliver Stone" 8.0 1986 120
+Drama "Braveheart" "Mel Gibson" 8.3 1995 178
